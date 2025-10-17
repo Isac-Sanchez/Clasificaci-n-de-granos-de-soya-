@@ -1,0 +1,3 @@
+0 Soja_buen_estado
+1 2soja_mal_estado
+2 3soja_muy_mal_estado
